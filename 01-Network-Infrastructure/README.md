@@ -42,7 +42,8 @@ direct access to the physical network.
 ### 1. Network Isolation
 Configured a private Hyper-V virtual switch to isolate
 the lab environment from the physical network while
-allowing communication between connected virtual machines.<img width="721" height="378" alt="01- Private virtual switch" src="https://github.com/user-attachments/assets/85655e54-0c2c-4bd8-85c0-c8b249966f4e" />
+allowing communication between connected virtual machines.
+<img width="721" height="378" alt="01- Private virtual switch" src="https://github.com/user-attachments/assets/85655e54-0c2c-4bd8-85c0-c8b249966f4e" />
 
 
 ### 2. Virtual Machine Deployment
