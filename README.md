@@ -1,75 +1,68 @@
-# SecureEdge | Cybersecurity Home Lab #
+# SecureEdge | Cybersecurity Home Lab
 
-![Status](https://img.shields.io/badge/Status-In%20Progress-orange)
-![Platform](https://img.shields.io/badge/Platform-Hyper--V-blue)
-![OS](https://img.shields.io/badge/OS-Windows%20Server%202022-0078D4)
-![Focus](https://img.shields.io/badge/Focus-Blue%20Team-008080)
+**Active Directory · Network Security · Identity and Access Management**
 
-# Project Overview #
-SecureEdge is a personal cybersecurity home lab designed to
-simulate an enterprise IT environment and develop practical
-skills in system administration, network security and
-security operations.
+A simulated enterprise environment built with Microsoft Hyper-V
+to develop practical experience in infrastructure security,
+access control and security operations.
 
-This project forms part of my professional development as
-I transition into cybersecurity, complementing my Certificate
-IV in Cyber Security studies.
+## Environment Architecture
 
-The environment will progressively incorporate identity
-management, security hardening, centralised logging,
-threat detection and incident investigation.
+```mermaid
+flowchart TD
+    A["SecureEdge-LAN — 10.10.10.0/24"]
+    A --- B["SEC-DC01 — Active Directory & DNS"]
+    A --- C["WS01 — Windows 11"]
+    A --- D["FS01 — File Server"]
 
-#Project Objectives#
+    style A fill:#16324F,color:#ffffff
+    style B fill:#176B87,color:#ffffff
+    style C fill:#176B87,color:#ffffff
+    style D fill:#176B87,color:#ffffff
+```
 
-- Design and deploy an isolated virtual network.
-- Configure and manage Active Directory Domain Services.
-- Implement role-based access control and Group Policy.
-- Apply security hardening techniques.
-- Collect and analyse Windows security event logs.
-- Deploy a SIEM solution for centralised monitoring.
-- Investigate security alerts and document findings.
-- Develop technical documentation and reporting skills.
+## Project Portfolio
 
-## Technologies
-
-| Technology | Purpose |
-| Microsoft Hyper-V | Virtualisation |
-| Windows Server 2022 | Server infrastructure |
-| Windows 11 | Client workstation |
-| Active Directory | Identity and access management |
-| DNS | Name resolution |
-| Group Policy | Security configuration |
-| SIEM | Security monitoring and analysis |
-
-# Lab Roadmap #
-
-| Lab | Project | Status |
-| 01 | Virtual Network Infrastructure | In Progress |
-| 02 | Windows Server Deployment | Planned |
-| 03 | Active Directory and DNS | Planned |
-| 04 | User and Group Management | Planned |
+| Lab | Technical Focus | Status |
+|---|---|---|
+| 01 | Network Infrastructure and Isolation | Implemented |
+| 02 | Active Directory and DNS | Implemented |
+| 03 | Identity and Group Management | Implemented |
+| 04 | File Server and Access Control | In progress |
 | 05 | Group Policy and Security Hardening | Planned |
-| 06 | Windows Event Log Analysis | Planned |
-| 07 | SIEM Deployment and Configuration | Planned |
-| 08 | Security Monitoring and Alert Investigation | Planned |
-| 09 | Incident Response and Reporting | Planned |
-| 10 | Vulnerability Management | Planned |
+| 06 | Windows Security Event Analysis | Planned |
+| 07 | SIEM Deployment and Monitoring | Planned |
 
-# Documentation #
+## Featured Troubleshooting
 
-Each lab will include:
+### Investigating a File Access Restriction
 
-- Objectives and technical requirements
-- Implementation and configuration
-- Screenshots and supporting evidence
-- Security considerations
-- Testing and validation
-- Troubleshooting and lessons learned
+**Problem:** An authorised Finance employee could read
+files but could not create or modify them.
 
-**Author : Monica Giraldo**
+**Investigation:** Reviewed Active Directory group membership,
+NTFS permissions and Effective Access.
 
-Cyber Security Student | Aspiring SOC Analyst
+**Root cause:** Missing security group permissions at the
+SMB share level.
 
-Perth, Western Australia
+**Resolution:** Granted the Finance security group Change
+and Read permissions, restoring authorised write access
+while maintaining least privilege.
+
+## Technical Skills
+
+| Area | Technologies and Concepts |
+|---|---|
+| Infrastructure | Hyper-V, Windows Server 2022, Windows 11 |
+| Networking | IPv4, DNS, Network Isolation |
+| Identity | Active Directory, Security Groups, OUs |
+| Access Control | RBAC, NTFS, SMB, Least Privilege |
+| Troubleshooting | Effective Access, Permissions Analysis |
+
+## Author
+
+**Monica Giraldo**  
+Cyber Security Student | Perth, Western Australia
 
 [GitHub Profile](https://github.com/MonicaGiraldo21)
