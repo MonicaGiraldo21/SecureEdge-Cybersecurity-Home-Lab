@@ -25,7 +25,7 @@ flowchart TD
 
 | Lab | Technical Focus | Status |
 |---|---|---|
-| 01 | Network Infrastructure and Isolation | Implemented |
+| 01 | Network Infrastructure and Isolation | Completed |
 | 02 | Active Directory and DNS | Implemented |
 | 03 | Identity and Group Management | Implemented |
 | 04 | File Server and Access Control | In progress |
