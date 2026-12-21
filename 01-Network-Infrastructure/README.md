@@ -57,4 +57,35 @@ security, manageability and fault isolation.
 
 <img width="623" height="164" alt="02-VM-Deployment" src="https://github.com/user-attachments/assets/0ced8b3d-1a8e-4db4-9e70-66a1e5f38234" />
 
-### 3. Connectivity Validation
+### 3. IP Addressing and DNS Configuration
+
+Verified the workstation's static IPv4 address, subnet
+mask and internal DNS configuration using `ipconfig /all`.
+
+
+<img width="745" height="484" alt="WS01-SERER" src="https://github.com/user-attachments/assets/56be8b1b-1e91-4224-9941-1c5612586cd2" />
+
+
+
+### 4. Connectivity Validation
+
+Verified connectivity from WS01 to the domain controller
+and file server using ICMP. Confirmed internal DNS resolution
+using `nslookup`.
+
+| Test | Expected Result | Status |
+|---|---|---|
+| Domain Controller | 10.10.10.10 reachable | Passed |
+| File Server | 10.10.10.30 reachable | Passed |
+| DNS Resolution | FS01 resolves to 10.10.10.30 | Passed |
+
+
+
+<img width="519" height="522" alt="image" src="https://github.com/user-attachments/assets/1e60c794-7c14-4dc7-9ca3-a201db796590" />
+
+## Outcome
+
+Established an isolated virtual infrastructure supporting
+centralised authentication, file services and future
+security monitoring activities.
+
