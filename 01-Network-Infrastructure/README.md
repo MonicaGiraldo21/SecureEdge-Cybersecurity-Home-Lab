@@ -49,5 +49,12 @@ allowing communication between connected virtual machines.
 
 
 ### 2. Virtual Machine Deployment
+Deployed three virtual machines with dedicated roles
+to simulate an enterprise environment. Separating domain
+services, file storage and client operations supports
+security, manageability and fault isolation.
+
+
+<img width="623" height="164" alt="02-VM-Deployment" src="https://github.com/user-attachments/assets/0ced8b3d-1a8e-4db4-9e70-66a1e5f38234" />
 
 ### 3. Connectivity Validation
