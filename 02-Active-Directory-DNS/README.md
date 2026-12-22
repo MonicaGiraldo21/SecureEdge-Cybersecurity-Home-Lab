@@ -88,6 +88,15 @@ logon server and DNS domain through command-line validation.
 | Domain | secureedge.test |
 
 
+### 5. Active Directory Service Discovery
+
+Validated DNS SRV records using nslookup to confirm
+that domain clients can discover the domain controller
+providing LDAP services over TCP port 389.
+
+<img width="741" height="280" alt="06-DNS-Service-Discovery" src="https://github.com/user-attachments/assets/ac493db7-5bad-4a72-87b3-6f2cf9b6fc36" />
+
+
 ## Security and Privacy
 
 All demonstrations are conducted in an isolated virtual
