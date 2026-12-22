@@ -67,7 +67,8 @@ Verified the workstation's static IPv4 address, subnet
 mask and internal DNS configuration using `ipconfig /all`.
 
 
-<img width="745" height="484" alt="WS01-SERER" src="https://github.com/user-attachments/assets/56be8b1b-1e91-4224-9941-1c5612586cd2" />
+<img width="756" height="484" alt="04-ServerHostname" src="https://github.com/user-attachments/assets/01f3e86f-0a30-45d0-a06f-5806735a64c2" />
+
 
 
 
