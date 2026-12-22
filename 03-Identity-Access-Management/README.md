@@ -41,7 +41,8 @@ and minimise individual permission assignments.
 Verified group membership before initiating the
 simulated employee offboarding process.
 
-<img width="439" height="387" alt="06-Employees-Finance " src="https://github.com/user-attachments/assets/2e228d38-7965-4050-87c9-c5a89bab9955" />
+<img width="570" height="358" alt="10- Security-Group" src="https://github.com/user-attachments/assets/fcbe536f-0ecc-4633-82b7-5b6b9df1c820" />
+
 
 ### 2. Employee Offboarding
 
@@ -57,32 +58,37 @@ administrative review.
 
 ### 3. Access Revocation Validation
 
-Attempt a new domain sign-in from WS01 using the
-former employee's credentials to verify that
-authentication is denied following account deactivation.
+Attempted a new domain sign-in from WS01 using
+the former employee's credentials.
+
+Windows denied authentication, confirming that
+account deactivation prevented a new domain session.
 
 
 <img width="586" height="532" alt="08-Account-Disabled" src="https://github.com/user-attachments/assets/23871b14-8481-4860-a256-6e0ad99219ff" />
 
-
-
-
 ## Validation
 
-| Security Control | Status |
+| Security Control | Result |
 |---|---|
-| Security group membership | Verified |
-| Authorised Finance folder access | Pending |
-| Account deactivation | Pending |
-| Departmental access removal | Pending |
-| Authentication denial | Pending |
+| Finance security group membership | Verified |
+| Active Directory account deactivation | Passed |
+| Disabled account authentication attempt | Access denied |
 
-## Expected Outcome
+## Outcome
 
-Demonstrate centralised identity administration,
-role-based access provisioning and effective access
-revocation throughout the employee lifecycle.
+Successfully demonstrated centralised identity management,
+role-based access provisioning and employee offboarding
+within an Active Directory environment.
+
+Validated that disabling an employee account prevents
+new domain authentication while preserving the account
+for administrative review and auditing.
 
 ---
+
+[Return to Project Portfolio](../README.md)
+
+
 
 [Return to Project Portfolio](../README.md)
