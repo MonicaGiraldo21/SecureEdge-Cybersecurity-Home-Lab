@@ -75,7 +75,6 @@ logon server and DNS domain through command-line validation.
 
 <img width="491" height="363" alt="05-Domain-validation" src="https://github.com/user-attachments/assets/f6e680ca-ba43-493c-a480-7d0594fcb930" />
 
-<img width="725" height="467" alt="06-Network-Configuration-Verification" src="https://github.com/user-attachments/assets/b1689069-ed98-46ae-9834-fc0967008f95" />
 
 
 
