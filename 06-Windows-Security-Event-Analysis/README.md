@@ -53,23 +53,66 @@ The event confirms that the administrator successfully
 disabled Juliana's account. The activity is consistent
 with the simulated employee offboarding scenario.
 
-<!-- Screenshot: Event 4725 -->
+
 
 ### 2. Failed Authentication — Event ID 4625
 
-Investigate failed authentication attempts and analyse
-the associated failure reason, status codes, logon type
-and affected account.
+Investigated a failed interactive logon attempt involving
+a previously disabled employee account.
 
-<!-- Screenshot: Event 4625 -->
 
-### 3. Successful Authentication — Event ID 4624
+<img width="574" height="555" alt="Screenshot 2026-12-22 140903" src="https://github.com/user-attachments/assets/a819c1db-cd44-4a2f-a684-f5593f83c9fd" />
 
-Review successful authentication events to establish
-a baseline for legitimate user activity and compare
-successful and failed logon attempts.
 
-<!-- Screenshot: Event 4624 -->
+**Analysis**
+
+Correlated the failed authentication event with the
+previous account deactivation event (4725).
+
+The failure code confirmed that authentication was
+rejected because the account was disabled, validating
+the offboarding control.
+
+### 3. Successful Network Authentication — Event ID 4624
+
+Investigated a successful network logon recorded
+on the domain controller.
+
+<img width="573" height="599" alt="image" src="https://github.com/user-attachments/assets/597df33d-af93-4bc9-ade9-a9a698cfb95b" />
+
+**Analysis**
+
+The event confirms that Andrew's account successfully
+established a network logon session on the domain
+controller.
+
+The elevated token warrants further investigation to
+determine whether the account's privileges and activity
+were consistent with its intended role.
+
+
+
+
+### 4. Administrative Password Reset — Event ID 4724
+
+Investigated a successful password reset performed
+by a domain administrator.
+
+<img width="556" height="544" alt="Screenshot 2026-12-22 142206" src="https://github.com/user-attachments/assets/0992b7ea-6448-40fe-b05f-d01701d91837" />
+
+
+**Analysis**
+
+The event confirms that a privileged account successfully
+reset an employee's password.
+
+**Security Considerations**
+
+Administrative password resets should be monitored to
+identify potential account compromise or misuse of
+privileged access. Unexpected activity should be
+investigated against authorised password reset requests.
+
 
 ## Investigation Summary
 
@@ -80,6 +123,7 @@ successful and failed logon attempts.
 | Successful authentication | Pending |
 
 ## Skills Demonstrated
+
 
 - Windows security log analysis
 - Security event identification
