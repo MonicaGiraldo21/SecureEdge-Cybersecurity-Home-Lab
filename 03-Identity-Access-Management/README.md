@@ -89,6 +89,3 @@ for administrative review and auditing.
 
 [Return to Project Portfolio](../README.md)
 
-
-
-[Return to Project Portfolio](../README.md)
