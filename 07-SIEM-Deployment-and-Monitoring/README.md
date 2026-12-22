@@ -1,4 +1,4 @@
-# 07 | SIEM Deployment and Security Monitoring
+[SecureEdge-Lab-01.docx](https://github.com/user-attachments/files/36700810/SecureEdge-Lab-01.docx)# 07 | SIEM Deployment and Security Monitoring
 
 **Wazuh · Ubuntu Server · SIEM · Log Analysis · Threat Detection**
 
@@ -39,9 +39,34 @@ SecureEdge environment.
 Configured a dedicated Linux virtual machine to host
 the Wazuh security monitoring platform.
 
+<img width="725" height="350" alt="1  Ubuntu Server Deployment" src="https://github.com/user-attachments/assets/239b5ef4-46f1-4231-801f-c26f4ce0c5a5" />
+
+
+
 ### 2. Wazuh Installation
 
+Deployed Wazuh using the all-in-one installation
+architecture on Ubuntu Server.
+
+Verified that the Wazuh Manager, Indexer and
+Dashboard services were active and running
+using systemctl.
+
+<img width="1018" height="132" alt="2  Wazuh-Installation" src="https://github.com/user-attachments/assets/81f42885-80ed-4033-9d5f-b1f45b7d849a" />
+
+
 ### 3. Wazuh Dashboard
+
+Successfully accessed the Wazuh web dashboard
+through HTTPS and authenticated using the
+administrator account.
+
+Verified the availability of the centralised
+security monitoring interface in preparation
+for endpoint integration and security event analysis.
+
+<img width="1686" height="1203" alt="3 Wazuh-dashboard" src="https://github.com/user-attachments/assets/6f054cdc-5ddd-49c5-b0b0-cf5de862fbf2" />
+
 
 ### 4. Endpoint Agent Deployment
 
