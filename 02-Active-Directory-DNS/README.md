@@ -69,6 +69,23 @@ Directory service discovery.
 
 ### 4. Domain Authentication Validation
 
+Verified domain authentication from WS01 using a standard
+domain user account. Confirmed the authenticated identity,
+logon server and DNS domain through command-line validation.
+
+<img width="491" height="363" alt="05-Domain-validation" src="https://github.com/user-attachments/assets/f6e680ca-ba43-493c-a480-7d0594fcb930" />
+
+<img width="491" height="363" alt="06-DNS-Service-Discovery" src="https://github.com/user-attachments/assets/d930d16b-2ef9-4dcc-9c2a-937aec8d7952" />
+
+
+
+| Validation | Result |
+|---|---|
+| Workstation | WS01 |
+| Domain User | SECUREEDGE\andrew |
+| Logon Server | SEC-DC01 |
+| Domain | secureedge.test |
+
 
 ## Security and Privacy
 
