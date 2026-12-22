@@ -1,5 +1,3 @@
-<img width="1015" height="172" alt="image" src="https://github.com/user-attachments/assets/372fc3e1-0753-4c28-abdd-b29bbc299826" /># 05 | Group Policy and Security Hardening
-
 **Active Directory · Group Policy · Endpoint Security · System Hardening**
 
 ## Objective
@@ -60,9 +58,11 @@ Domain, Private and Public profiles using netsh.
 All profiles were enabled with default inbound traffic
 blocked and outbound traffic allowed.
 
-<img width="921" height="347" alt="Screenshot 2026-12-22 135446" src="https://github.com/user-attachments/assets/05e1d81b-d138-4386-b8fb-a782e3c163ee" />
+
 <img width="958" height="670" alt="Screenshot 2026-12-22 135424" src="https://github.com/user-attachments/assets/0ab9fbaa-4cd1-422b-a5f2-d373df03b19e" />
 
+
+<img width="921" height="347" alt="Screenshot 2026-12-22 135446" src="https://github.com/user-attachments/assets/05e1d81b-d138-4386-b8fb-a782e3c163ee" />
 
 
 
