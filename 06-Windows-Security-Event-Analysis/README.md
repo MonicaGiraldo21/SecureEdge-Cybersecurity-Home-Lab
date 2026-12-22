@@ -39,13 +39,7 @@ subsequent authentication activity.
 Investigated an account deactivation event recorded
 on the domain controller.
 
-| Field | Finding |
-|---|---|
-| Subject | SECUREEDGE\Administrator |
-| Target Account | SECUREEDGE\juliana |
-| Host | SEC-DC01 |
-| Timestamp | 21 December 2026, 7:55:19 PM |
-| Audit Result | Success |
+<img width="574" height="555" alt="Screenshot 2026-12-22 140903" src="https://github.com/user-attachments/assets/a819c1db-cd44-4a2f-a684-f5593f83c9fd" />
 
 **Analysis**
 
@@ -57,11 +51,11 @@ with the simulated employee offboarding scenario.
 
 ### 2. Failed Authentication — Event ID 4625
 
-Investigated a failed interactive logon attempt involving
-a previously disabled employee account.
+Investigated a failed interactive logon attempt 
 
 
-<img width="574" height="555" alt="Screenshot 2026-12-22 140903" src="https://github.com/user-attachments/assets/a819c1db-cd44-4a2f-a684-f5593f83c9fd" />
+<img width="529" height="561" alt="image" src="https://github.com/user-attachments/assets/8051f0e9-ca46-4b1f-bf20-278173bea2c8" />
+
 
 
 **Analysis**
