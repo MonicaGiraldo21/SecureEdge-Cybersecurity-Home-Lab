@@ -47,6 +47,10 @@ allowing communication between connected virtual machines.
 
 <img width="721" height="378" alt="01- Private virtual switch" src="https://github.com/user-attachments/assets/85655e54-0c2c-4bd8-85c0-c8b249966f4e" />
 
+---
+
+[Return to Project Portfolio](../README.md)
+
 
 ### 2. Virtual Machine Deployment
 Deployed three virtual machines with dedicated roles
