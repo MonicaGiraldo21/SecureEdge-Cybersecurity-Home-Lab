@@ -67,6 +67,9 @@ documents but could not create new files.
 Reviewed Active Directory group membership, NTFS
 permissions and Effective Access.
 
+<img width="762" height="540" alt="21-IssueFound" src="https://github.com/user-attachments/assets/a3295676-ffce-466d-86c4-fd3b25b1c7bf" />
+
+
 
 **Root Cause**
 
@@ -75,11 +78,12 @@ SMB share permissions.
 
 **Resolution**
 
-
 Added GG_Finance to the share permissions and
 granted Change and Read access.
 
 ## Validation
+
+
 
 | Test | Result |
 |---|---|
