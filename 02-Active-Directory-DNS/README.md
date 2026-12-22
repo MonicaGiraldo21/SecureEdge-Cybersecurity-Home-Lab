@@ -40,7 +40,8 @@ Configured SEC-DC01 as the primary domain controller
 for the secureedge.test domain, providing centralised
 authentication and internal DNS services.
 
-<img width="725" height="467" alt="06-Network-Configuration-Verification" src="https://github.com/user-attachments/assets/71719b1e-0767-4705-9e02-b51bf776c9c8" />
+<img width="696" height="431" alt="06-Network-Configuration-Verification" src="https://github.com/user-attachments/assets/5bc8aced-82cf-4dd8-a48a-08f5eac55b85" />
+
 
 
 
