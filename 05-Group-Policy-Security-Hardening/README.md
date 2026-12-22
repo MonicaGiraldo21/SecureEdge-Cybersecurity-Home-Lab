@@ -78,6 +78,12 @@ using command-line tools and Windows Registry queries.
 | Removable storage restrictions | Registry query | Enabled |
 | Windows Firewall | netsh advfirewall | All profiles enabled |
 
+<img width="1020" height="124" alt="Screenshot 2026-12-22 135623" src="https://github.com/user-attachments/assets/a784f52b-7b54-40fb-bc47-5d639b75aeee" />
+
+<img width="1015" height="172" alt="Screenshot 2026-12-22 135706" src="https://github.com/user-attachments/assets/5d7dd124-06fa-4e75-9c6f-b6b6b7de5127" />
+
+
+
 ## Security Principles
 
 - Defence in depth
