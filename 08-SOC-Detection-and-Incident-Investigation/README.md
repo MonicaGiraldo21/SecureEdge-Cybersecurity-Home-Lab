@@ -251,29 +251,14 @@ directory in real time and report changes to file contents.
 ```
 
 **Investigation Findings**
-
-| Parameter | Finding |
-|---|---|
-| Affected Endpoint | WS01 |
-| Monitored File | `C:\SensitiveData\Payroll.txt` |
-| Detection Method | File Integrity Monitoring |
-| Monitoring Mode | Real-time |
-| Original Salary | $65,000 |
-| Modified Salary | $95,000 |
-| Financial Difference | $30,000 |
-| CIA Triad Principle | Integrity |
-| Detection Result | Successful |
-
 The modification was identified through the Wazuh FIM
-dashboard. Examination of the `file.diff` field revealed
-the original and modified salary values.
+dashboard.
 
 **Technical Evidence**
 
 <img width="795" height="422" alt="10 File-Manipulation" src="https://github.com/user-attachments/assets/ed981b6d-dd60-4e54-bb3f-d05841bae486" />
 
 <img width="952" height="562" alt="11 File-Manipulation2" src="https://github.com/user-attachments/assets/a2140f69-2640-4bf9-b4f1-999c9750b9c3" />
-
 
 
 **Security Assessment**
