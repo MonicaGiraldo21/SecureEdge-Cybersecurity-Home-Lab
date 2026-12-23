@@ -36,13 +36,31 @@ alerts and documenting recommended incident response actions.
 
 ## Technical Evidence
 
-### 1. Privileged Group Membership Modification
+### 1. Unexpected User Account Creation
 
 **Objective**
 
-Detect the addition of a user account to the local
-Administrators group and investigate potential
-unauthorised privilege escalation.
+Identify unexpected account creation that could indicate
+an attempt to establish persistent access.
+
+**Investigation**
+
+Windows Security Event ID 4720 was identified
+through Wazuh Threat Hunting following the creation
+of a local user account.
+
+|<img width="658" height="342" alt="8 Unexpected-User-Account-Creation" src="https://github.com/user-attachments/assets/277c9dd4-fe91-4d2c-aca3-d9bd88289f01" />
+
+
+### 2. Privileged Group Membership Modification
+
+**Event Correlation**
+
+Further investigation identified that the newly
+created account was added to the local Administrators
+group approximately four minutes later.
+
+<img width="777" height="469" alt="9 User-added-to-Administrators" src="https://github.com/user-attachments/assets/7736bd1d-5735-42c4-8844-b21303f53356" />
 
 **Investigation**
 
@@ -60,30 +78,6 @@ unauthorised privilege escalation.
 - Remove unauthorised privileges if confirmed.
 
 ---
-
-### 2. Unexpected User Account Creation
-
-**Objective**
-
-Identify unexpected account creation that could indicate
-an attempt to establish persistent access.
-
-**Investigation**
-
-Windows Security Event ID 4720 was identified
-through Wazuh Threat Hunting following the creation
-of a local user account.
-
-|<img width="658" height="342" alt="8 Unexpected-User-Account-Creation" src="https://github.com/user-attachments/assets/277c9dd4-fe91-4d2c-aca3-d9bd88289f01" />
-
-**Event Correlation**
-
-Further investigation identified that the newly
-created account was added to the local Administrators
-group approximately four minutes later.
-
-<img width="777" height="469" alt="9 User-added-to-Administrators" src="https://github.com/user-attachments/assets/7736bd1d-5735-42c4-8844-b21303f53356" />
-
 
 This sequence could indicate an attempt to establish
 persistence and escalate privileges.
