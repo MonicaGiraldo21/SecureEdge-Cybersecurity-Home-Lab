@@ -58,7 +58,8 @@ of a local user account.
 
 Further investigation identified that the newly
 created account was added to the local Administrators
-group approximately four minutes later.
+group approximately four minutes later.This sequence could indicate an attempt to establish
+persistence and escalate privileges.
 
 <img width="777" height="469" alt="9 User-added-to-Administrators" src="https://github.com/user-attachments/assets/7736bd1d-5735-42c4-8844-b21303f53356" />
 
@@ -76,42 +77,6 @@ group approximately four minutes later.
 - Identify the account responsible for the modification.
 - Review recent activity associated with both accounts.
 - Remove unauthorised privileges if confirmed.
-
----
-
-This sequence could indicate an attempt to establish
-persistence and escalate privileges.
-
-**Custom Detection Rule**
-
-Configured a Wazuh monitor to detect new local
-user accounts on WS01.
-
-| Parameter | Configuration |
-|---|---|
-| Detection Threshold | 1 matching finding |
-| Detection Window | 5 minutes |
-| Monitoring Interval | 1 minute |
-| Alert Severity | Medium (Level 3) |
-
-**Detection Validation**
-
-Created a disabled test account named Suspicious-Test
-to validate the detection rule.
-
-Successfully generated a medium-severity alert
-and removed the temporary account following validation.
-
-**Classification**
-
-True Positive — Authorised simulation.
-**Recommended Response**
-
-- Validate the account against approved requests.
-- Identify the account creator.
-- Review assigned privileges and group memberships.
-- Disable unauthorised accounts pending investigation.
-
 ---
 
 ### 3. Security Event Log Cleared
