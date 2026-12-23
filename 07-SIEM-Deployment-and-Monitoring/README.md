@@ -90,9 +90,9 @@ confirmed DNS resolution of the domain controller.
 
 | Test | Result |
 |---|---|
-| Ubuntu Server deployment | Pending |
-| Wazuh service availability | Pending |
-| Dashboard accessibility | Pending |
+| Ubuntu Server deployment | Completed|
+| Wazuh service availability | Completed |
+| Dashboard accessibility | Dashboard accessed|
 | Endpoint connectivity | Pending |
 | Security event collection | Pending |
 | Security event investigation | Pending |
