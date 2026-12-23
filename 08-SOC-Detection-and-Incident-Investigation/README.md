@@ -237,7 +237,63 @@ using Wazuh File Integrity Monitoring (FIM).
 
 **Investigation**
 
-Pending.
+A controlled payroll manipulation scenario was conducted
+to evaluate the effectiveness of File Integrity Monitoring
+(FIM) in detecting unauthorised changes to sensitive data.
+
+**Monitoring Configuration**
+
+Configured the Wazuh Agent on WS01 to monitor a dedicated
+directory in real time and report changes to file contents.
+
+```xml
+<directories realtime="yes" report_changes="yes">C:\SensitiveData</directories>
+```
+
+**Investigation Findings**
+
+| Parameter | Finding |
+|---|---|
+| Affected Endpoint | WS01 |
+| Monitored File | `C:\SensitiveData\Payroll.txt` |
+| Detection Method | File Integrity Monitoring |
+| Monitoring Mode | Real-time |
+| Original Salary | $65,000 |
+| Modified Salary | $95,000 |
+| Financial Difference | $30,000 |
+| CIA Triad Principle | Integrity |
+| Detection Result | Successful |
+
+The modification was identified through the Wazuh FIM
+dashboard. Examination of the `file.diff` field revealed
+the original and modified salary values.
+
+**Technical Evidence**
+
+<img width="795" height="422" alt="10 File-Manipulation" src="https://github.com/user-attachments/assets/ed981b6d-dd60-4e54-bb3f-d05841bae486" />
+
+
+**Security Assessment**
+
+Unauthorised modification of payroll information could
+result in financial fraud, inaccurate financial reporting
+and loss of confidence in business records.
+
+Content change monitoring provided additional context
+by identifying the specific information modified during
+the simulation.
+
+**Recommended Security Controls**
+
+- Restrict write permissions to authorised personnel.
+- Implement approval workflows for payroll modifications.
+- Monitor critical files for unexpected changes.
+- Investigate the user and process responsible for modifications.
+- Restrict access to monitoring logs containing sensitive data.
+
+**Classification**
+
+True Positive — Authorised simulation.
 
 **Recommended Response**
 
