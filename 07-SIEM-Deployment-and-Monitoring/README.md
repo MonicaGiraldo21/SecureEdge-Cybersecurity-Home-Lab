@@ -82,25 +82,73 @@ confirmed DNS resolution of the domain controller.
 
 ### 4. Endpoint Agent Deployment
 
-### 5. Centralised Log Monitoring
+Installed and enrolled the Wazuh Agent on WS01
+using an enrolment token.
 
-### 6. Security Event Investigation
+Verified successful communication between the
+Windows workstation and the Wazuh Manager through
+the centralised dashboard.
+
+<img width="1308" height="199" alt="5  Agent deployment wazuh" src="https://github.com/user-attachments/assets/dcb1a3d6-9dc9-4d16-8521-e4b00a7f406e" />
+
+
+
+
+### 5. Security Event Investigation
+
+### Detection Scenario — Repeated Authentication Failures
+
+**Objective**
+
+Detect potentially suspicious authentication activity
+on a monitored Windows workstation.
+
+**Detection Configuration**
+
+|<img width="1308" height="199" alt="5  Monitoring-Alert" src="https://github.com/user-attachments/assets/908a9796-6ef4-4f1b-8797-9923f97f095b" />
+
+
+**Simulation**
+
+Generated controlled failed authentication attempts
+on WS01 to simulate suspicious login activity.
+
+**Investigation**
+
+Reviewed authentication failure findings through
+the Threat Hunting dashboard and correlated them
+with the custom monitor alert.
+
+**Result**
+
+Successfully triggered a high-severity alert after
+the configured detection threshold was reached.
+
+**Security Recommendation**
+
+Implement an appropriate account lockout policy
+and investigate repeated authentication failures
+for potential brute-force activity.
 
 ## Validation
 
 | Test | Result |
 |---|---|
-| Ubuntu Server deployment | Completed|
-| Wazuh service availability | Completed |
-| Dashboard accessibility | Dashboard accessed|
-| Endpoint connectivity | Pending |
-| Security event collection | Pending |
-| Security event investigation | Pending |
+| Ubuntu Server deployment | Passed |
+| Wazuh service availability | Passed |
+| Dashboard accessibility | Passed |
+| Endpoint connectivity | Passed |
+| Security event collection | Passed |
+| Custom alert generation | Passed |
+| Authentication event investigation | Passed |
 
 ## Outcome
 
-In progress.
+Successfully deployed a centralised SIEM solution,
+integrated a Windows endpoint and implemented a
+custom detection rule for repeated authentication
+failures.
 
----
-
-[Return to Project Portfolio](../README.md)
+Demonstrated practical skills in Linux administration,
+endpoint monitoring, log analysis, detection engineering
+and security event investigation.
