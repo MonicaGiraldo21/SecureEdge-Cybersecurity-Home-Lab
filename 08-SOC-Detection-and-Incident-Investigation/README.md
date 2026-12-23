@@ -272,6 +272,9 @@ the original and modified salary values.
 
 <img width="795" height="422" alt="10 File-Manipulation" src="https://github.com/user-attachments/assets/ed981b6d-dd60-4e54-bb3f-d05841bae486" />
 
+<img width="952" height="562" alt="11 File-Manipulation2" src="https://github.com/user-attachments/assets/a2140f69-2640-4bf9-b4f1-999c9750b9c3" />
+
+
 
 **Security Assessment**
 
