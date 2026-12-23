@@ -67,6 +67,18 @@ for endpoint integration and security event analysis.
 
 <img width="1686" height="1203" alt="3 Wazuh-dashboard" src="https://github.com/user-attachments/assets/6f054cdc-5ddd-49c5-b0b0-cf5de862fbf2" />
 
+### Network Configuration and Connectivity
+
+Configured a static IPv4 address on the Ubuntu
+SIEM server using Netplan and connected it to
+the isolated SecureEdge-LAN virtual switch.
+
+Validated network connectivity using ICMP and
+confirmed DNS resolution of the domain controller.
+
+<img width="611" height="333" alt="4 Validation-Wazuh-controller" src="https://github.com/user-attachments/assets/2906d527-40b0-44af-b362-c0b6737bd12e" />
+
+
 
 ### 4. Endpoint Agent Deployment
 
