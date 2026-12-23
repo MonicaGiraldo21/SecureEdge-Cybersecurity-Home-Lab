@@ -103,24 +103,17 @@ the centralised dashboard.
 Detect potentially suspicious authentication activity
 on a monitored Windows workstation.
 
-<img width="890" height="201" alt="5  Monitoring-Alert" src="https://github.com/user-attachments/assets/77a459c8-5d49-4d35-bbd8-84c29c625222" />
-
-
 **Simulation**
 
 Generated controlled failed authentication attempts
 on WS01 to simulate suspicious login activity.
 
-**Investigation**
-
-Reviewed authentication failure findings through
-the Threat Hunting dashboard and correlated them
-with the custom monitor alert.
-
 **Result**
 
 Successfully triggered a high-severity alert after
 the configured detection threshold was reached.
+
+<img width="890" height="201" alt="5  Monitoring-Alert" src="https://github.com/user-attachments/assets/77a459c8-5d49-4d35-bbd8-84c29c625222" />
 
 **Security Recommendation**
 
