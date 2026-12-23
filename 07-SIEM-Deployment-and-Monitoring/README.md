@@ -103,8 +103,7 @@ the centralised dashboard.
 Detect potentially suspicious authentication activity
 on a monitored Windows workstation.
 
-
-<img width="1308" height="199" alt="5  Monitoring-Alert" src="https://github.com/user-attachments/assets/15a7e678-a141-4649-90aa-c07473f2001f" />
+<img width="890" height="201" alt="5  Monitoring-Alert" src="https://github.com/user-attachments/assets/77a459c8-5d49-4d35-bbd8-84c29c625222" />
 
 
 **Simulation**
