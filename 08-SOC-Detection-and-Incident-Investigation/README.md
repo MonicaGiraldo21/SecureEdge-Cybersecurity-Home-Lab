@@ -68,18 +68,49 @@ unauthorised privilege escalation.
 Identify unexpected account creation that could indicate
 an attempt to establish persistent access.
 
-| Detection Parameter | Configuration |
-|---|---|
-| Target Endpoint | WS01 |
-| Windows Event ID | 4720 |
-| Event Source | Windows Security |
-| Security Category | Persistence |
-| Planned Severity | Medium |
-
 **Investigation**
 
-Pending.
+Windows Security Event ID 4720 was identified
+through Wazuh Threat Hunting following the creation
+of a local user account.
 
+|<img width="658" height="342" alt="8 Unexpected-User-Account-Creation" src="https://github.com/user-attachments/assets/277c9dd4-fe91-4d2c-aca3-d9bd88289f01" />
+
+**Event Correlation**
+
+Further investigation identified that the newly
+created account was added to the local Administrators
+group approximately four minutes later.
+
+<img width="777" height="469" alt="9 User-added-to-Administrators" src="https://github.com/user-attachments/assets/7736bd1d-5735-42c4-8844-b21303f53356" />
+
+
+This sequence could indicate an attempt to establish
+persistence and escalate privileges.
+
+**Custom Detection Rule**
+
+Configured a Wazuh monitor to detect new local
+user accounts on WS01.
+
+| Parameter | Configuration |
+|---|---|
+| Detection Threshold | 1 matching finding |
+| Detection Window | 5 minutes |
+| Monitoring Interval | 1 minute |
+| Alert Severity | Medium (Level 3) |
+
+**Detection Validation**
+
+Created a disabled test account named Suspicious-Test
+to validate the detection rule.
+
+Successfully generated a medium-severity alert
+and removed the temporary account following validation.
+
+**Classification**
+
+True Positive — Authorised simulation.
 **Recommended Response**
 
 - Validate the account against approved requests.
